@@ -9,7 +9,7 @@ Kostenloses Windows-Programm für Miner in Star Citizen. Es liest den Mining-Bil
 - **Gadgets und Module** in die Rechnung einbeziehen
 - **Raffinerie:** Station mit dem höchsten Erlös für die ganze Ladung und die nächstgelegene
 - **Zusammen minen:** Schiff, Laser und Fracht der Gruppe sehen, große Steine gemeinsam berechnen
-- **Ertrag aufteilen**, auch für frühere Sessions
+- **Ertrag aufteilen**, auch für frühere Sessions und für Erz, das schon in der Raffinerie liegt
 
 ## Installieren
 1. ZIP herunterladen und den **ganzen Ordner** entpacken.
@@ -23,6 +23,7 @@ Mehr steht in der Anleitung (PDF) im Ordner.
 - Alle Ergebnisse sind Schätzungen.
 - **Prospector:** am besten bei 3440 × 1440. Bei kleiner Auflösung werden Zahlen öfter falsch gelesen.
 - **MOLE:** in Erprobung (vorderer und rechter Turm mit Arbor MH2).
+- **Golem:** in Erprobung (Pitman-Laser). Je nach Anzeige werden die Werte erst gelesen, wenn ein Stein anvisiert ist.
 - Das Overlay braucht das Spiel im rahmenlosen Fenster (Borderless).
 
 ## Deine Daten
